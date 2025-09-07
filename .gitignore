@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Dependencies
+/node_modules
+
+# Next.js build output and cache
+/.next/
+/.swc
+
+# Log files
+npm-debug.log*
+
+# TypeScript cache and auto-generated types
+*.tsbuildinfo
+next-env.d.ts
