@@ -19,7 +19,7 @@ export default function CastList({ cast }: { cast: CastMember[] }) {
                 src={
                   actor.profile_path
                     ? `https://image.tmdb.org/t/p/w500${actor.profile_path}`
-                    : '/placeholder-avatar.png'
+                    : '/placeholder-avatar.jpg'
                 }
                 alt={actor.name}
                 fill
